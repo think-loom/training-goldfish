@@ -25,9 +25,10 @@ It works on e-learning scripts, slide decks, lesson and workshop plans, video an
 ### Claude Code
 
 ```text
-/plugin marketplace add think-loom/training-goldfish
-/plugin install training-goldfish
+/plugin install training-goldfish --marketplace think-loom/training-goldfish
 ```
+
+On Claude Code older than 2.1.275, run `/plugin marketplace add think-loom/training-goldfish` first, then `/plugin install training-goldfish@training-goldfish`.
 
 ### Claude desktop app and claude.ai
 
