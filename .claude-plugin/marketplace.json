@@ -3,6 +3,7 @@
   "owner": {
     "name": "Think Loom"
   },
+  "description": "Training Goldfish: fresh AI reviewers for training material, built on Google's open-source Elephant Goldfish Model.",
   "plugins": [
     {
       "name": "training-goldfish",
