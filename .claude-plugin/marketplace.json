@@ -1,0 +1,18 @@
+{
+  "name": "training-goldfish",
+  "owner": {
+    "name": "Think Loom"
+  },
+  "plugins": [
+    {
+      "name": "training-goldfish",
+      "source": "./",
+      "description": "Fresh AI reviewers for training material: a first-time learner, the builder, quiz, template and source checkers, the trainer, or one you describe. Built on Google's open-source Elephant Goldfish Model.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Think Loom"
+      },
+      "category": "education"
+    }
+  ]
+}
